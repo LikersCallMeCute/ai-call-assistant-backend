@@ -1,0 +1,2 @@
+2026-02-20 16:11:37.413059 | Spam | 30% | Hello sir we are calling from credit card department
+2026-02-20 16:17:27.911372 | Spam | 95% | High | Hello sir we are offering free credit card loan
